@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Shopping Cart</title>
+        <link href="style.css" rel="stylesheet" type="text/css">
+    </head>
+    <body>
+        <header>
+            <div>
+                <img src="images/LOgo2.png">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="ShoppingCart.html">Cart</a></li>
+                    <li><a href="CoffeeSelection.html">Coffees</a></li>
+                    <li><a href="BrewingEquipment.html">Equipment</a></li>
+                    <li><a href="Events.html">Events</a></li>
+                    <li><a href="Subscriptions.html">Subscription</a></li>
+                </ul>
+            </nav>
+        </header>
+        <h1>Coffees saved</h1>
+        <div class="g-cataloge">
+            <div style="display: none" class="c-coffee" id="cart-Espresso">
+                <img src="images/coffee-T/Espresso.jpg">
+                <h3>Espresso</h3>
+                <p>Bold, concentrated coffee shot</p>
+                <p>Notes: Rich, intense, cocoa</p>
+                <p>Brew: Espresso machine</p>
+                <span>$19.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-Americano">
+                <img src="images/coffee-T/Americano.jpg">
+                <h3>Americano</h3>
+                <p>Espresso diluted with hot water</p>
+                <p>Notes: Smooth, balanced</p>
+                <p>Brew: Espresso + hot water</p>
+                <span>$29.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-Latte">
+                <img src="images/coffee-T/Latte.jpg">
+                <h3>Latte</h3>
+                <p>Espresso with steamed milk.</p>
+                <p>Notes: Creamy, mellow</p>
+                <p>Brew: Espresso machine</p>
+                <span>$36.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-Cappuccino">
+                <img src="images/coffee-T/Cappuccino.jpg">
+                <h3>Cappuccino</h3>
+                <p>Equal espresso, milk, and foam</p>
+                <p>Notes: Velvety, bold</p>
+                <p>Brew: Espresso machine</p>
+                <span>$17.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-flat-white">
+                <img src="images/coffee-T/Flat White.jpg">
+                <h3>Flat White</h3>
+                <p>Smooth espresso with microfoam</p>
+                <p>Notes: Silky, rich</p>
+                <p>Brew: Espresso machine</p>
+                <span>$28.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-Mocha">
+                <img src="images/coffee-T/Mocha.jpg">
+                <h3>Mocha</h3>
+                <p>Espresso with chocolate and milk</p>
+                <p>Notes: Sweet, chocolatey</p>
+                <p>Brew: Espresso machine</p>
+                <span>$26.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-Macchiato">
+                <img src="images/coffee-T/Macchiato.jfif">
+                <h3>Macchiato</h3>
+                <p>Espresso topped with foam</p>
+                <p>Notes: Strong, aromatic</p>
+                <p>Brew: Espresso machine</p>
+                <span>$19.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-cold-brew">
+                <img src="images/coffee-T/Cold Brew.jpg">
+                <h3>Cold Brew</h3>
+                <p>Slow-steeped, chilled coffee</p>
+                <p>Notes: Smooth, low-acid</p>
+                <p>Brew: Cold brew method</p>
+                <span>$12.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-iced-coffee">
+                <img src="images/coffee-T/Iced Coffee.jpg">
+                <h3>Iced Coffee</h3>
+                <p>Brewed hot, served cold</p>
+                <p>Notes: Bright, refreshing</p>
+                <p>Brew: Drip or pour-over</p>
+                <span>$18.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-french-press-machine">
+                <img src="images/coffee-T/French Press.jpg">
+                <h3>French Press</h3>
+                <p>Full-immersion brew style</p>
+                <p>Notes: Bold, full-bodied</p>
+                <p>Brew: French press</p>
+                <span>$25.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-pour-over">
+                <img src="images/coffee-T/Pour Over.jpg">
+                <h3>Pour Over</h3>
+                <p>Manual, controlled brewing</p>
+                <p>Notes: Clean, complex</p>
+                <p>Brew: V60 / Chemex</p>
+                <span>$30.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-drip-coffee">
+                <img src="images/coffee-T/Drip Coffee.jpg">
+                <h3>Drip Coffee</h3>
+                <p>Classic everyday coffee</p>
+                <p>Notes: Balanced, smooth</p>
+                <p>Brew: Drip machine</p>
+                <span>$21.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-turkish-coffee">
+                <img src="images/coffee-T/Turkish Coffee.jpg">
+                <h3>Turkish Coffee</h3>
+                <p>Finely ground, unfiltered brew</p>
+                <p>Notes: Strong, spiced</p>
+                <p>Brew: Cezve</p>
+                <span>$22.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-Ristretto">
+                <img src="images/coffee-T/Ristretto.jpg">
+                <h3>Ristretto</h3>
+                <p>Shorter, stronger espresso shot</p>
+                <p>Notes: Sweet, intense</p>
+                <p>Brew: Espresso machine</p>
+                <span>$16.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="c-coffee" id="cart-Affogato">
+                <img src="images/coffee-T/Affogato.jfif">
+                <h3>Affogato</h3>
+                <p>Espresso over vanilla ice cream</p>
+                <p>Notes: Sweet, bitter contrast</p>
+                <p>Brew: Espresso machine</p>
+                <span>$24.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+
+        <h1>equipment saved</h1>
+        <div class="g-equipment">
+            <div style="display: none" class="e-equipment" id="cart-espresso-machine">
+                <img src="images/Equipment/Espresso Machine.jpg">
+                <h3>Espresso Machine</h3>
+                <p>Description: Café-quality espresso with precision control</p>
+                <p>Tip: Preheat fully and grind fresh</p>
+                <p>Best for: ☕ Espresso • 🏠 Home Baristas</p>
+                <span>$106.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="e-equipment" id="cart-manual-espresso">
+                <img src="images/Equipment/Manual Espresso (Lever).jpg">
+                <h3>Manual Espresso (Lever)</h3>
+                <p>Description: Hands-on brewing with total extraction control</p>
+                <p>Tip: Apply slow, even pressure</p>
+                <p>Best for: 🎯 Enthusiasts • 🎨 Craft Brewing</p>
+                <span>$86.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="e-equipment" id="cart-pour-over-kit">
+                <img src="images/Equipment/Pour-Over Kit.jpg">
+                <h3>Pour-Over Kit</h3>
+                <p>Description: Clean, nuanced flavors in every cup</p>
+                <p>Tip: Pour slowly in circles</p>
+                <p>Best for: 🌿 Light Roasts • ✨ Flavor Clarity</p>
+                <span>$66.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="e-equipment" id="cart-french-press-machine">
+                <img src="images/Equipment/French Press.jfif">
+                <h3>French Press</h3>
+                <p>Description: Bold, full-bodied immersion brew</p>
+                <p>Tip: Coarse grind, 4-minute steep</p>
+                <p>Best for: 💪 Strong Coffee • 👥 Sharing</p>
+                <span>$98.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="e-equipment" id="cart-aero-press">
+                <img src="images/Equipment/AeroPress.jpg">
+                <h3>AeroPress</h3>
+                <p>Description: Smooth, versatile, and travel-friendly</p>
+                <p>Tip: Experiment with brew time</p>
+                <p>Best for: ✈️ Travel • 🔬 Experimenting</p>
+                <span>$126.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="e-equipment" id="cart-cold-brew-maker">
+                <img src="images/Equipment/Cold Brew Maker.webp">
+                <h3>Cold Brew Maker</h3>
+                <p>Description: Smooth, low-acid cold extraction</p>
+                <p>Tip: Steep 12–18 hours cold</p>
+                <p>Best for: ❄️ Iced Coffee • 🌞 Summer</p>
+                <span>$56.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="e-equipment" id="cart-drip-coffee-machine">
+                <img src="images/Equipment/Drip Coffee Machine.webp">
+                <h3>Drip Coffee Machine</h3>
+                <p>Description: Consistent, everyday brewing made simple</p>
+                <p>Tip: Use filtered water</p>
+                <p>Best for: 🕒 Daily Use • ☕ Multiple Cups</p>
+                <span>$45.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+            <div style="display: none" class="e-equipment" id="cart-burr-coffee-grinder">
+                <img src="images/Equipment/Burr Coffee Grinder.jpg">
+                <h3>Burr Coffee Grinder</h3>
+                <p>Description: Uniform grinding for better extraction</p>
+                <p>Tip: Match grind to brew</p>
+                <p>Best for: ⚙️ Precision • 🌈 All Methods</p>
+                <span>$156.99</span>
+                 <button class="c-btn">Remove</button>
+            </div>
+        </div>
+        <footer>
+            <h3>Boutique coffees</h3>
+            <p>Crafting premium coffe for everyday rituals</p>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="CoffeeSelection.html">Shop</a>
+                <a href="Subscriptions.html">Subscriptions</a>
+            </nav>
+            <h3>Contact Us</h3>
+            <p>Instagram . Facebook . X</p>
+            <p>&copy; 2026 Boutique Coffees</p>
+        </footer>
+    <script src="cart.js" defer></script>
+    </body>
+</html>

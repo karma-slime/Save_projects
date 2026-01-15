@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Coffee Selection</title>
+        <link href="style.css" rel="stylesheet" type="text/css">
+    </head>
+    <body>
+        <header>
+            <div>
+                <img src="images/LOgo2.png">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="ShoppingCart.html">Cart</a></li>
+                    <li><a href="CoffeeSelection.html">Coffees</a></li>
+                    <li><a href="BrewingEquipment.html">Equipment</a></li>
+                    <li><a href="Events.html"></a>Events</li>
+                    <li><a href="Subscriptions.html">Subscription</a></li>
+                </ul>
+            </nav>
+            <div class="s-bar">
+                <input type="search" placeholder="Search coffee..">
+                <button>🔍</button>
+            </div>
+        </header>
+        <h1>Coffees Offered</h1>
+        <div class="g-cataloge">
+            <div class="c-coffee" data-id="Espresso">
+                <img src="images/coffee-T/Espresso.jpg">
+                <h3>Espresso</h3>
+                <p>Bold, concentrated coffee shot</p>
+                <p>Notes: Rich, intense, cocoa</p>
+                <p>Brew: Espresso machine</p>
+                <span>$19.99</span>
+                 <button data-target="cart-Espresso" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Americano">
+                <img src="images/coffee-T/Americano.jpg">
+                <h3>Americano</h3>
+                <p>Espresso diluted with hot water</p>
+                <p>Notes: Smooth, balanced</p>
+                <p>Brew: Espresso + hot water</p>
+                <span>$29.99</span>
+                 <button data-target="cart-Americano" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Latte">
+                <img src="images/coffee-T/Latte.jpg">
+                <h3>Latte</h3>
+                <p>Espresso with steamed milk.</p>
+                <p>Notes: Creamy, mellow</p>
+                <p>Brew: Espresso machine</p>
+                <span>$36.99</span>
+                 <button data-target="cart-Latte" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Cappuccino">
+                <img src="images/coffee-T/Cappuccino.jpg">
+                <h3>Cappuccino</h3>
+                <p>Equal espresso, milk, and foam</p>
+                <p>Notes: Velvety, bold</p>
+                <p>Brew: Espresso machine</p>
+                <span>$17.99</span>
+                 <button data-target="cart-Cappuccino" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="flat-white">
+                <img src="images/coffee-T/Flat White.jpg">
+                <h3>Flat White</h3>
+                <p>Smooth espresso with microfoam</p>
+                <p>Notes: Silky, rich</p>
+                <p>Brew: Espresso machine</p>
+                <span>$28.99</span>
+                 <button data-target="cart-flat-white" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Mocha">
+                <img src="images/coffee-T/Mocha.jpg">
+                <h3>Mocha</h3>
+                <p>Espresso with chocolate and milk</p>
+                <p>Notes: Sweet, chocolatey</p>
+                <p>Brew: Espresso machine</p>
+                <span>$26.99</span>
+                 <button data-target="cart-Mocha" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Macchiato">
+                <img src="images/coffee-T/Macchiato.jfif">
+                <h3>Macchiato</h3>
+                <p>Espresso topped with foam</p>
+                <p>Notes: Strong, aromatic</p>
+                <p>Brew: Espresso machine</p>
+                <span>$19.99</span>
+                 <button data-target="cart-Macchiato" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="cold-brew">
+                <img src="images/coffee-T/Cold Brew.jpg">
+                <h3>Cold Brew</h3>
+                <p>Slow-steeped, chilled coffee</p>
+                <p>Notes: Smooth, low-acid</p>
+                <p>Brew: Cold brew method</p>
+                <span>$12.99</span>
+                 <button data-target="cart-cold-brew" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="iced-coffee">
+                <img src="images/coffee-T/Iced Coffee.jpg">
+                <h3>Iced Coffee</h3>
+                <p>Brewed hot, served cold</p>
+                <p>Notes: Bright, refreshing</p>
+                <p>Brew: Drip or pour-over</p>
+                <span>$18.99</span>
+                 <button data-target="cart-iced-coffee" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="french-press">
+                <img src="images/coffee-T/French Press.jpg">
+                <h3>French Press</h3>
+                <p>Full-immersion brew style</p>
+                <p>Notes: Bold, full-bodied</p>
+                <p>Brew: French press</p>
+                <span>$25.99</span>
+                 <button data-target="cart-french-press" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="pour-over">
+                <img src="images/coffee-T/Pour Over.jpg">
+                <h3>Pour Over</h3>
+                <p>Manual, controlled brewing</p>
+                <p>Notes: Clean, complex</p>
+                <p>Brew: V60 / Chemex</p>
+                <span>$30.99</span>
+                 <button data-target="cart-pour-over" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="drip-coffee">
+                <img src="images/coffee-T/Drip Coffee.jpg">
+                <h3>Drip Coffee</h3>
+                <p>Classic everyday coffee</p>
+                <p>Notes: Balanced, smooth</p>
+                <p>Brew: Drip machine</p>
+                <span>$21.99</span>
+                 <button data-target="cart-drip-coffee" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="turkish-coffee">
+                <img src="images/coffee-T/Turkish Coffee.jpg">
+                <h3>Turkish Coffee</h3>
+                <p>Finely ground, unfiltered brew</p>
+                <p>Notes: Strong, spiced</p>
+                <p>Brew: Cezve</p>
+                <span>$22.99</span>
+                 <button data-target="cart-turkish-coffee" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Ristretto">
+                <img src="images/coffee-T/Ristretto.jpg">
+                <h3>Ristretto</h3>
+                <p>Shorter, stronger espresso shot</p>
+                <p>Notes: Sweet, intense</p>
+                <p>Brew: Espresso machine</p>
+                <span>$16.99</span>
+                 <button data-target="cart-Ristretto" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Affogato">
+                <img src="images/coffee-T/Affogato.jfif">
+                <h3>Affogato</h3>
+                <p>Espresso over vanilla ice cream</p>
+                <p>Notes: Sweet, bitter contrast</p>
+                <p>Brew: Espresso machine</p>
+                <span>$24.99</span>
+                 <button data-target="cart-Affogato" class="add-btn">Add to cart</button>
+            </div>
+        </div>
+        <footer>
+            <h3>Boutique coffees</h3>
+            <p>Crafting premium coffe for everyday rituals</p>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="CoffeeSelection.html">Shop</a>
+                <a href="Subscriptions.html">Subscriptions</a>
+            </nav>
+            <h3>Contact Us</h3>
+            <p>Instagram . Facebook . X</p>
+            <p>&copy; 2026 Boutique Coffees</p>
+        </footer>
+    <script src="cart.js" defer></script>
+    </body>
+</html>

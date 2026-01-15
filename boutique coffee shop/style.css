@@ -1,0 +1,18 @@
+/* coffee selection */
+.c-coffee img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+/* Brewing-equipment */
+.e-equipment img {
+  width: 400px;
+  height: 500px;
+  object-fit: cover;
+}
+/* events and workshop */
+.g-events img, .g-spaces img {
+  width: 350px;
+  height: 200px;
+  object-fit: cover;
+}
