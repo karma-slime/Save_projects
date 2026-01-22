@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Offers and Subscriptions</title>
+        <link href="style.css" rel="stylesheet" type="text/css">
+    </head>
+    <body>
+        <header class="nav-h">
+            <img class="nav-logo" src="images/LOgo2.png">
+            <nav>
+                <ul class="nav-ul">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="ShoppingCart.html">Cart</a></li>
+                    <li><a href="CoffeeSelection.html">Coffees</a></li>
+                    <li><a href="BrewingEquipment.html">Equipment</a></li>
+                    <li><a href="Events.html">Events</a></li>
+                    <li><a href="Subscriptions.html">Subscription</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <div id="reg" class="event-reg">
+            <button class="close-R" onclick="closeReg()">&times;</button>
+            <div class="form-a">
+                <h2 class="h-reg">Register of event</h2>
+                <form action="#" method="#">
+                    <label>First Name</label><input type="text" class="reg-d"><br>
+                    <label>Last Name</label><input type="text" class="reg-d"><br>
+                    <label>Email</label><input type="email" placeholder="Example@gmail.com" id="reg-d"><br>
+                    <input type="submit" placeholder="Register" class="btn">
+                </form>
+            </div>
+        </div>
+        <div class="hero">
+            <h1>Events & Workshops</h1>
+            <p>Discover different events That make the coffee experience fun and engaging</p>
+            <img src="images/events/intro 2.webp">
+        </div>
+        <h2>Fun experiences</h2>
+        <div class="g-events">
+            <div class="e-events">
+                <h3>Coffee Tasting Session</h3>
+                <img src="images/events/Coffee Tasting Session.png">
+                <p>Explore single-origin coffees and learn<br>how to identify flavor notes</p>
+                <p>March 14 · 6 to 8 PM</p>
+                <p>Boutique Coffees Roastery</p>
+                <button onclick="openReg()">Register</button>
+            </div>
+            <div class="e-events">
+                <h3>Home Brewing Workshop</h3>
+                <img src="images/events/Home Brewing Workshop 2.png">
+                <p>Master pour-over and French press techniques at home</p>
+                <p>March 21 · 10 to 12 PM</p>
+                <p>In-Store</p>
+                <button onclick="openReg()">Register</button>
+            </div>
+            <div class="e-events">
+                <h3>Meet the Roaster</h3>
+                <img src="images/events/Home Brewing Workshop.jpg">
+                <p>Discover our sourcing process and meet the minds behind the beans</p>
+                <p>April 5 · 5 to 7 PM</p>
+                <p>In-Store</p>
+                <button onclick="openReg()">Register</button>
+            </div>
+        </div>
+        <h2>Exceptional event locations</h2>
+        <div class="g-spaces">
+            <div class="e-spaces">
+                <img src="images/events/coffee Roastery.jpg">
+                <h3>Boutique Coffees Roastery</h3>
+                <p>a spacious room with alot of coffee brewing equipment</p>
+                <button>Details</button>
+            </div>
+            <div class="e-spaces">
+                <img src="images/events/in store.webp">
+                <h3>Boutique Coffee's shope</h3>
+                <p>a lovely location with a scenic view</p>
+                <button>Details</button>
+            </div>
+            <div class="e-spaces">
+                <img src="images/events/open park.jpg">
+                <h3>Boutique Coffees Roastery</h3>
+                <p>a beautiful park used some times for events</p>
+                <button>Details</button>
+            </div>
+        </div>
+        <footer class="site-footer">
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <h3>Boutique Coffees</h3>
+                    <p>Crafting premium coffee for everyday rituals</p>
+                </div>
+
+                <div class="footer-nav">
+                    <h3>Quick Links</h3>
+                    <nav>
+                        <a href="index.html">Home</a>
+                        <a href="Subscriptions.html">Subscriptions</a>
+                        <a href="about.html">About</a>
+                        <a href="contact.html">Contact</a>
+                    </nav>
+                </div>
+
+                <div class="footer-social">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <img src="images/instagram.png" alt="Instagram">
+                        <img src="images/facebook.png" alt="Facebook">
+                        <img src="images/x.png" alt="X">
+                    </div>
+                </div>
+
+            </div>
+            <p class="footer-copy">&copy; 2026 Boutique Coffees</p>
+        </footer>
+
+    <script>
+        const register = document.getElementById("reg")
+        function closeReg(){register.style.display = "none"}
+        function openReg(){register.style.display = "block"}
+    </script>
+    </body>
+</html>

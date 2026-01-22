@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Offers and Subscriptions</title>
+        <link href="style.css" rel="stylesheet" type="text/css">
+    </head>
+    <body>
+        <header class="nav-h">
+            <img class="nav-logo" src="images/LOgo2.png">
+            <nav>
+               <ul class="nav-ul">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="ShoppingCart.html">Cart</a></li>
+                    <li><a href="CoffeeSelection.html">Coffees</a></li>
+                    <li><a href="BrewingEquipment.html">Equipment</a></li>
+                    <li><a href="Events.html">Events</a></li>
+                    <li><a href="Subscriptions.html">Subscription</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="s-bar">
+                <input class="s-bar-a" type="search" placeholder="Search coffee.." id="searchInput" autocomplete="off">
+                <button id="searchBtn" class="s-bar-b">🔍</button>
+            </div>
+        </header>
+        <h1 class="h1">Coffees Offered</h1>
+        <div class="g-cataloge">
+            <div class="c-coffee" data-id="Espresso" data-name="Espresso">
+                <img src="images/coffee-T/Espresso.jpg">
+                <h3>Espresso</h3>
+                <p>Bold, concentrated coffee shot</p>
+                <p>Notes: Rich, intense, cocoa</p>
+                <p>Brew: Espresso machine</p>
+                <span>K1900.99</span>
+                 <button data-target="cart-Espresso" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Americano" data-name="Americano">
+                <img src="images/coffee-T/Americano.jpg">
+                <h3>Americano</h3>
+                <p>Espresso diluted with hot water</p>
+                <p>Notes: Smooth, balanced</p>
+                <p>Brew: Espresso + hot water</p>
+                <span>K2900.99</span>
+                 <button data-target="cart-Americano" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Latte" data-name="Latte">
+                <img src="images/coffee-T/Latte.jpg">
+                <h3>Latte</h3>
+                <p>Espresso with steamed milk.</p>
+                <p>Notes: Creamy, mellow</p>
+                <p>Brew: Espresso machine</p>
+                <span>K3600.99</span>
+                 <button data-target="cart-Latte" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Cappuccino" data-name="Cappuccino">
+                <img src="images/coffee-T/Cappuccino.jpg">
+                <h3>Cappuccino</h3>
+                <p>Equal espresso, milk, and foam</p>
+                <p>Notes: Velvety, bold</p>
+                <p>Brew: Espresso machine</p>
+                <span>K1700.99</span>
+                 <button data-target="cart-Cappuccino" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="flat-white" data-name="flat-white">
+                <img src="images/coffee-T/Flat White.jpg">
+                <h3>Flat White</h3>
+                <p>Smooth espresso with microfoam</p>
+                <p>Notes: Silky, rich</p>
+                <p>Brew: Espresso machine</p>
+                <span>K2800.99</span>
+                 <button data-target="cart-flat-white" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Mocha" data-name="Mocha">
+                <img src="images/coffee-T/Mocha.jpg">
+                <h3>Mocha</h3>
+                <p>Espresso with chocolate and milk</p>
+                <p>Notes: Sweet, chocolatey</p>
+                <p>Brew: Espresso machine</p>
+                <span>K2600.99</span>
+                 <button data-target="cart-Mocha" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Macchiato" data-name="Macchiato">
+                <img src="images/coffee-T/Macchiato.jfif">
+                <h3>Macchiato</h3>
+                <p>Espresso topped with foam</p>
+                <p>Notes: Strong, aromatic</p>
+                <p>Brew: Espresso machine</p>
+                <span>K1900.99</span>
+                 <button data-target="cart-Macchiato" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="cold-brew" data-name="cold-brew">
+                <img src="images/coffee-T/Cold Brew.jpg">
+                <h3>Cold Brew</h3>
+                <p>Slow-steeped, chilled coffee</p>
+                <p>Notes: Smooth, low-acid</p>
+                <p>Brew: Cold brew method</p>
+                <span>k1200.99</span>
+                 <button data-target="cart-cold-brew" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="iced-coffee" data-name="iced-coffee">
+                <img src="images/coffee-T/Iced Coffee.jpg">
+                <h3>Iced Coffee</h3>
+                <p>Brewed hot, served cold</p>
+                <p>Notes: Bright, refreshing</p>
+                <p>Brew: Drip or pour-over</p>
+                <span>K1800.99</span>
+                 <button data-target="cart-iced-coffee" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="french-press" data-name="french-press">
+                <img src="images/coffee-T/French Press.jpg">
+                <h3>French Press</h3>
+                <p>Full-immersion brew style</p>
+                <p>Notes: Bold, full-bodied</p>
+                <p>Brew: French press</p>
+                <span>K2500.99</span>
+                 <button data-target="cart-french-press" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="pour-over" data-name="pour-over">
+                <img src="images/coffee-T/Pour Over.jpg">
+                <h3>Pour Over</h3>
+                <p>Manual, controlled brewing</p>
+                <p>Notes: Clean, complex</p>
+                <p>Brew: V60 / Chemex</p>
+                <span>K3000.99</span>
+                 <button data-target="cart-pour-over" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="drip-coffee" data-name="drip-coffee">
+                <img src="images/coffee-T/Drip Coffee.jpg">
+                <h3>Drip Coffee</h3>
+                <p>Classic everyday coffee</p>
+                <p>Notes: Balanced, smooth</p>
+                <p>Brew: Drip machine</p>
+                <span>K2100.99</span>
+                 <button data-target="cart-drip-coffee" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="turkish-coffee" data-name="turkish-coffee">
+                <img src="images/coffee-T/Turkish Coffee.jpg">
+                <h3>Turkish Coffee</h3>
+                <p>Finely ground, unfiltered brew</p>
+                <p>Notes: Strong, spiced</p>
+                <p>Brew: Cezve</p>
+                <span>K2200.99</span>
+                 <button data-target="cart-turkish-coffee" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Ristretto" data-name="Ristretto">
+                <img src="images/coffee-T/Ristretto.jpg">
+                <h3>Ristretto</h3>
+                <p>Shorter, stronger espresso shot</p>
+                <p>Notes: Sweet, intense</p>
+                <p>Brew: Espresso machine</p>
+                <span>K1600.99</span>
+                 <button data-target="cart-Ristretto" class="add-btn">Add to cart</button>
+            </div>
+            <div class="c-coffee" data-id="Affogato" data-name="Affogato">
+                <img src="images/coffee-T/Affogato.jfif">
+                <h3>Affogato</h3>
+                <p>Espresso over vanilla ice cream</p>
+                <p>Notes: Sweet, bitter contrast</p>
+                <p>Brew: Espresso machine</p>
+                <span>K2400.99</span>
+                 <button data-target="cart-Affogato" class="add-btn">Add to cart</button>
+            </div>
+        </div>
+        <div id="cart-toast" class="cart-toast">
+            Item added to cart
+        </div>
+        <footer class="site-footer">
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <h3>Boutique Coffees</h3>
+                    <p>Crafting premium coffee for everyday rituals</p>
+                </div>
+
+                <div class="footer-nav">
+                    <h3>Quick Links</h3>
+                    <nav>
+                        <a href="index.html">Home</a>
+                        <a href="Subscriptions.html">Subscriptions</a>
+                        <a href="about.html">About</a>
+                        <a href="contact.html">Contact</a>
+                    </nav>
+                </div>
+
+                <div class="footer-social">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <img src="images/instagram.png" alt="Instagram">
+                        <img src="images/facebook.png" alt="Facebook">
+                        <img src="images/x.png" alt="X">
+                    </div>
+                </div>
+
+            </div>
+            <p class="footer-copy">&copy; 2026 Boutique Coffees</p>
+        </footer>
+
+    <script src="cart.js" defer></script>
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const searchBtn = document.getElementById('searchBtn');
+        const products = Array.from(document.querySelectorAll('.c-coffee'));
+
+        const productNames = products.map(p => p.dataset.name);
+
+        searchInput.addEventListener('input', function (e) {
+            const value = this.value;
+            if (!value) return;
+
+            const match = productNames.find(name => name.toLowerCase().startsWith(value.toLowerCase()));
+
+            if (match && match.toLowerCase() !== value.toLowerCase()) {
+                this.value = match;
+                this.setSelectionRange(value.length, match.length);
+            }
+        });
+
+        function performSearch() {
+            const query = searchInput.value.toLowerCase();
+            let firstMatch = null;
+
+            products.forEach(product => {
+                const name = product.dataset.name.toLowerCase();
+
+                if (name.includes(query)) {
+                    product.style.display = '';
+                    if (!firstMatch) firstMatch = product;
+                } 
+                else {product.style.display = 'none';}
+            });
+
+            if (firstMatch) {firstMatch.parentNode.prepend(firstMatch);}
+        }
+
+        searchBtn.addEventListener('click', performSearch);
+
+        searchInput.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                performSearch();
+            }
+        });
+    </script>
+    </body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Offers and Subscriptions</title>
+        <link href="style.css" rel="stylesheet" type="text/css">
+    </head>
+    <body>
+        <header class="nav-h">
+            <img class="nav-logo" src="images/LOgo2.png">
+            <nav>
+                <ul class="nav-ul">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="ShoppingCart.html">Cart</a></li>
+                    <li><a href="CoffeeSelection.html">Coffees</a></li>
+                    <li><a href="BrewingEquipment.html">Equipment</a></li>
+                    <li><a href="Events.html">Events</a></li>
+                    <li><a href="Subscriptions.html">Subscription</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="s-bar">
+                <input class="s-bar-a" type="search" placeholder="find equipment..." id="searchInput" autocomplete="off">
+                <button id="searchBtn" class="s-bar-b">🔍</button>
+            </div>
+        </header>
+        <h1 class="h1">Brewing equipment</h1>
+        <div class="g-equipment">
+            <div class="e-equipment" data-id="espresso-machine" data-name="espresso-machine">
+                <img src="images/Equipment/Espresso Machine.jpg">
+                <h3>Espresso Machine</h3>
+                <p>Description: Café-quality espresso with precision control</p>
+                <p>Tip: Preheat fully and grind fresh</p>
+                <p>Best for: Espresso and Home Baristas</p>
+                <span>K106000.99</span>
+                 <button data-target="cart-espresso-machine" class="add-btn">Add to cart</button>
+            </div>
+            <div class="e-equipment" data-id="manual-espresso" data-name="manual-espresso">
+                <img src="images/Equipment/Manual Espresso (Lever).jpg">
+                <h3>Manual Espresso (Lever)</h3>
+                <p>Description: Hands-on brewing with total extraction control</p>
+                <p>Tip: Apply slow, even pressure</p>
+                <p>Best for: Enthusiasts and Craft Brewing</p>
+                <span>K86000.99</span>
+                 <button data-target="cart-manual-espresso" class="add-btn">Add to cart</button>
+            </div>
+            <div class="e-equipment" data-id="pour-over-kit" data-name="pour-over-kit">
+                <img src="images/Equipment/Pour-Over Kit.jpg">
+                <h3>Pour-Over Kit</h3>
+                <p>Description: Clean, nuanced flavors in every cup</p>
+                <p>Tip: Pour slowly in circles</p>
+                <p>Best for: Light Roasts and Flavor Clarity</p>
+                <span>K66000.99</span>
+                 <button data-target="cart-pour-over-kit" class="add-btn">Add to cart</button>
+            </div>
+            <div class="e-equipment" data-id="french-press-machine" data-name="french-press-machine">
+                <img src="images/Equipment/French Press.jfif">
+                <h3>French Press</h3>
+                <p>Description: Bold, full-bodied immersion brew</p>
+                <p>Tip: Coarse grind, 4-minute steep</p>
+                <p>Best for: Strong Coffee and Sharing</p>
+                <span>K98000.99</span>
+                 <button data-target="cart-french-press-machine" class="add-btn">Add to cart</button>
+            </div>
+            <div class="e-equipment" data-id="aero-press" data-name="aero-press">
+                <img src="images/Equipment/AeroPress.jpg">
+                <h3>AeroPress</h3>
+                <p>Description: Smooth, versatile, and travel-friendly</p>
+                <p>Tip: Experiment with brew time</p>
+                <p>Best for: Travel and Experimenting</p>
+                <span>K126000.99</span>
+                 <button data-target="cart-aero-press" class="add-btn">Add to cart</button>
+            </div>
+            <div class="e-equipment" data-id="cold-brew-maker" data-name="cold-brew-maker">
+                <img src="images/Equipment/Cold Brew Maker.webp">
+                <h3>Cold Brew Maker</h3>
+                <p>Description: Smooth, low-acid cold extraction</p>
+                <p>Tip: Steep 12 to 18 hours cold</p>
+                <p>Best for: Iced Coffee and Summer</p>
+                <span>K56000.99</span>
+                 <button data-target="cart-cold-brew-maker" class="add-btn">Add to cart</button>
+            </div>
+            <div class="e-equipment" data-id="drip-coffee-machine" data-name="drip-coffee-machine">
+                <img src="images/Equipment/Drip Coffee Machine.webp">
+                <h3>Drip Coffee Machine</h3>
+                <p>Description: Consistent, everyday brewing made simple</p>
+                <p>Tip: Use filtered water</p>
+                <p>Best for: Daily Use and Multiple Cups</p>
+                <span>K45000.99</span>
+                 <button data-target="cart-drip-coffee-machine" class="add-btn">Add to cart</button>
+            </div>
+            <div class="e-equipment" data-id="burr-coffee-grinder" data-name="burr-coffee-grinder">
+                <img src="images/Equipment/Burr Coffee Grinder.jpg">
+                <h3>Burr Coffee Grinder</h3>
+                <p>Description: Uniform grinding for better extraction</p>
+                <p>Tip: Match grind to brew</p>
+                <p>Best for: Precision and All Methods</p>
+                <span>K156000.99</span>
+                 <button data-target="cart-burr-coffee-grinder" class="add-btn">Add to cart</button>
+            </div>
+        </div>
+        <div id="cart-toast" class="cart-toast">
+            Item added to cart
+        </div>
+        <footer class="site-footer">
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <h3>Boutique Coffees</h3>
+                    <p>Crafting premium coffee for everyday rituals</p>
+                </div>
+
+                <div class="footer-nav">
+                    <h3>Quick Links</h3>
+                    <nav>
+                        <a href="index.html">Home</a>
+                        <a href="Subscriptions.html">Subscriptions</a>
+                        <a href="about.html">About</a>
+                        <a href="contact.html">Contact</a>
+                    </nav>
+                </div>
+
+                <div class="footer-social">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <img src="images/instagram.png" alt="Instagram">
+                        <img src="images/facebook.png" alt="Facebook">
+                        <img src="images/x.png" alt="X">
+                    </div>
+                </div>
+
+            </div>
+            <p class="footer-copy">&copy; 2026 Boutique Coffees</p>
+        </footer>
+
+    <script src="cart.js" defer></script>
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const searchBtn = document.getElementById('searchBtn');
+        const products = Array.from(document.querySelectorAll('.e-equipment'));
+
+        const productNames = products.map(p => p.dataset.name);
+
+        searchInput.addEventListener('input', function (e) {
+            const value = this.value;
+            if (!value) return;
+
+            const match = productNames.find(name => name.toLowerCase().startsWith(value.toLowerCase()));
+
+            if (match && match.toLowerCase() !== value.toLowerCase()) {
+                this.value = match;
+                this.setSelectionRange(value.length, match.length);
+            }
+        });
+
+        function performSearch() {
+            const query = searchInput.value.toLowerCase();
+            let firstMatch = null;
+
+            products.forEach(product => {
+                const name = product.dataset.name.toLowerCase();
+
+                if (name.includes(query)) {
+                    product.style.display = '';
+                    if (!firstMatch) firstMatch = product;
+                } 
+                else {product.style.display = 'none';}
+            });
+
+            if (firstMatch) {firstMatch.parentNode.prepend(firstMatch);}
+        }
+
+        searchBtn.addEventListener('click', performSearch);
+
+        searchInput.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                performSearch();
+            }
+        });
+    </script>
+    </body>
+</html>
